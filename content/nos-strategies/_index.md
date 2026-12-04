@@ -40,7 +40,7 @@ blocks:
       text: "Retrouvez toutes les informations sur chacun de ces fonds :"
     items:
       - title: AEP, AG2R La Mondiale, AXA, Cardif, Generali, Intencial, Neuflize,
-          Oradea, Spirica, Suravenir, Swisslife.
+          Nortia, Oradea, Spirica, Suravenir, Swisslife.
         surtitle: ADS Venn Collective Alpha Europe P
         cta:
           url: https://www.arkea-am.com/jcms/rec_6380/fr/ads-venn-collective-alpha-europe-p
@@ -57,7 +57,7 @@ blocks:
         image:
           darken: true
         surtitle: ADS Venn Collective Alpha SMID US P
-        title: AG2R La Mondiale, Neuflize
+        title: AEP, AG2R La Mondiale, Neuflize
   - type: pushes
     column: 2
     image:
