@@ -19,10 +19,10 @@ blocks:
       text: contact@venn-capital.com
       blank: true
     image:
-      src: /images/uploads/office.jpg
+      src: /images/uploads/newton.jpg
   - type: map
     background: false
-    location: '{"type":"Point","coordinates":[2.3225243,48.8743234]}'
+    location: '{"type":"Point","coordinates":[5.368583,43.479659]}'
     zoom: 16
     grid: container
 ---
