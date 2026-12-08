@@ -10,7 +10,8 @@ blocks:
   - type: cta
     heading:
       surtitle: Venn Capital
-      title: 75, boulevard Haussmann - <span>75008 Paris</span>, France
+      title: 1165 Rue Jean René Guillibert Gauthier de la Lauzière - <span>CS 20583,
+        13290 Aix-en-Provence</span>, France
     cta:
       url: mailto:d.boismare@venn-capital.com
       text: contact@venn-capital.com
