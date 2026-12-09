@@ -4,6 +4,7 @@ draft: false
 date: 2026-12-09T18:00:15.841Z
 title: ADS Venn Collective Alpha Europe - décembre 2026
 description: "Pourquoi investir dans les actions européennes aujourd'hui? "
+categories: Article
 image:
   src: /images/uploads/ads-venn-collective-alpha-europe-122027.jpg
 ---
