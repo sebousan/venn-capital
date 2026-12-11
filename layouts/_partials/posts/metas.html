@@ -1,0 +1,7 @@
+<div class="metas">
+  {{ partial "commons/date.html" . }}
+  {{- $categories := "posts/categories.html" -}}
+  {{- if templates.Exists ( printf "_partials/%s" $categories ) }}
+    {{ partial $categories . }}
+  {{ end -}}
+</div>

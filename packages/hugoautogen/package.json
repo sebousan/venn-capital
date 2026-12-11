@@ -1,0 +1,14 @@
+{
+  "dependencies": {},
+  "devDependencies": {
+    "@fullhuman/postcss-purgecss": "^5",
+    "@uncinq/component-tokens": "^1.0.0",
+    "@uncinq/design-tokens": "^1.0.0",
+    "autoprefixer": "^10",
+    "postcss": "^8",
+    "postcss-cli": "^11",
+    "style-dictionary": "^5.0.0"
+  },
+  "name": "venn-capital",
+  "version": "0.1.0"
+}

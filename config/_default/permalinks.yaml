@@ -1,8 +1,10 @@
 _merge: deep
-persons: notre-equipe/:slug
-persons_statutes: notre-equipe/:slug
-posts: actualite/:year-:month-:day-:slug
-categories: actualite/:slug
-publications: blog/:year-:month-:day-:slug
-publications_authors: blog/:slug
-publications_categories: blog/:slug
+page:
+  persons: /notre-equipe/:slug/
+  posts: /actualite/:year-:month-:day-:slug/
+  publications: /blog/:year-:month-:day-:slug/
+term:
+  categories: /actualite/:slug/
+  persons_statutes: /notre-equipe/:slug/
+  publications_authors: /blog/:slug/
+  publications_categories: /blog/:slug/

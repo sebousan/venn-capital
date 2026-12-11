@@ -8,3 +8,16 @@
     @include media-breakpoint-up(lg)
         .row > div
             margin-left: 8.33333333%
+
+    // hugolify-theme-bootstrap styles the grid of a figure on the classes of v1
+    // (.block-figure-large...): v2 writes .block-large...
+    &.block-start
+        @extend .block-figure-start
+    &.block-end
+        @extend .block-figure-end
+    &.block-large
+        @extend .block-figure-large
+    &.block-container
+        @extend .block-figure-container
+    &.block-full
+        @extend .block-figure-full

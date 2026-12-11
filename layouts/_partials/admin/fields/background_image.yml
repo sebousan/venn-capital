@@ -1,0 +1,11 @@
+{{/* Venn Capital: the image of the hero is always a background, see
+     commons/hero.html (a hidden field of v1) */}}
+{{- $args := dict
+  "label" "Image de fond"
+  "name" "background_image"
+  "default" true
+  "hidden" true
+  "i18n" "duplicate"
+  -}}
+
+{{ partial "admin/widgets/boolean.js" $args }}

@@ -1,0 +1,8 @@
+{{/* One container for the whole footer, as in v1 (assets/sass/site/layout/_footer.sass) */}}
+<footer role="contentinfo" id="footer">
+  <div class="container">
+    {{ partial "footer/top.html" . }}
+    {{ partial "footer/bottom.html" . }}
+    {{ partialCached "footer/credit-hugolify.html" . }}
+  </div>
+</footer>

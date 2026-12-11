@@ -1,0 +1,7 @@
+{{/* Venn Capital: the authors (publications_authors) filter the publications too,
+     see publications/filters.html */}}
+{{- $hasCategories := partial "func/HasTaxonomyAvailable" (dict "section" "publications" "taxonomy" "publications_categories") -}}
+{{- $hasAuthors := partial "func/HasTaxonomyAvailable" (dict "section" "publications" "taxonomy" "publications_authors") -}}
+{{- if or $hasCategories $hasAuthors }}
+  {{ partial "commons/filters/button" . }}
+{{ end -}}

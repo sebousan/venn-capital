@@ -10,11 +10,17 @@ build:
     enable: true
 enableRobotsTXT: true
 imaging:
-  quality: 90
+  avif:
+    quality: 90
+  jpeg:
+    quality: 90
+  webp:
+    quality: 90
 markup:
   tableOfContents:
     ordered: true
 pagination:
   pagerSize: 6
 removePathAccents: true
+timeZone: "Europe/Paris"
 timeout: 600s

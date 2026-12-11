@@ -1,5 +1,9 @@
 _merge: deep
 
+# Icons: the Bootstrap Icons names of v1
+icons:
+  set: bootstrap
+
 # Javascript
 animation: true
 carousel: false
@@ -12,16 +16,19 @@ map: true
 
 # Config
 header:
+  expand: none # the menu is never inline: a full screen modal at every width
   layout: modal
-gutter: 30
+gutter:
+  desktop: 30
 container:
   desktop: 1498
 
 # Image
 hero:
   _merge: deep
-  cover: "600x600"
-  cover_mobile: "360x360"
+  cover:
+    desktop: "600x600"
+    mobile: "360x360"
 persons:
   _merge: deep
   image:
@@ -46,6 +53,12 @@ publications:
     _merge: deep
     desktop: "512x390"
     mobile: "300x229"
+# The table of contents slides in from the end, as the offcanvas of v1
+toc:
+  _merge: deep
+  drawer:
+    _merge: deep
+    position: end
 blocks:
   _merge: deep
   carousel:
@@ -60,18 +73,22 @@ blocks:
 
 # Admin
 admin:
-  cms: netlifycms
+  # Decap CMS (the default): the editors keep signing in with Netlify Identity
+  repo: sebousan/venn-capital
+  media:
+    max_file_size: 1000000 # 1 Mo, as in v1
+    pdf_max_file_size: 20000000 # 20 Mo, as in v1
 
   blocks:
-    enbale:
+    enable:
       - alert
-      - carousel
+      - carousel # layouts/_partials/admin/blocks/types/carousel.yml
       - cta
       - embed
       - figure
       - gallery
       - images
-      - information
+      - information # layouts/_partials/admin/blocks/types/information.yml
       - informations
       - latest
       - map
@@ -79,7 +96,115 @@ admin:
       - paragraph
       - pushes
       - quote
-      - selectedposts
-      - selectedpersons
-      - selectedpublications
+      - selected
       - title
+    # The site draws these blocks with templates of its own
+    # (layouts/_partials/blocks/templates), on the fields of v1
+    pushes:
+      fields:
+        - heading
+        - image
+        - column
+        - small
+        - items:
+            name: pushes
+            fields:
+              - surtitle
+              - surtitle2
+              - title
+              - text
+              - cta
+              - background_color
+              - color
+              - image:
+                  is_darken: true
+        - background
+    quote:
+      fields:
+        - quote
+        - author
+        - background
+    selected-persons:
+      fields:
+        - heading
+        - section-hidden: persons
+        - relation:
+            collection: persons
+            name: items
+            multiple: true
+        - show_more
+        - background
+
+  collections:
+    # No footer data: the footer of the site holds its logo and its menus
+    config:
+      files: [banner, credit, organization, schema, seo, llms, llms-full]
+    # The footer repeats the menus of the header: no footer menu to edit
+    menus:
+      files: [nav-header-primary, nav-header-secondary, nav-legal, nav-social]
+    # No statute to pick from: a person takes one from a list
+    # (layouts/_partials/admin/fields/persons_statutes.yml)
+    persons_statutes:
+      enable: false
+    # The fields of v1, and the SEO of hugolify-admin
+    persons:
+      fields:
+        - is_not_index
+        - draft
+        - title_page:
+            i18n: duplicate
+            compute: "{{fields.firstname}} {{fields.lastname}}"
+        - firstname
+        - lastname
+        - description
+        - persons_statutes
+        - contact
+        - datas
+        - body
+        - featured_image
+        - seo
+    posts:
+      fields:
+        - is_not_index
+        - draft
+        - date
+        - title_page
+        - description
+        - relation:
+            collection: categories
+            multiple: false
+        - featured_image
+        - pdf
+        - body
+        - seo
+    publications:
+      fields:
+        - is_not_index
+        - draft
+        - date
+        - title_page
+        - description
+        - relation:
+            collection: publications_categories
+            multiple: false
+        - publications_authors # layouts/_partials/admin/fields/publications_authors.yml
+        - press
+        - featured_image
+        - seo
+
+  fields:
+    # The image of the hero is always a background (commons/hero.html)
+    hero:
+      fields:
+        - title
+        - image:
+            fields:
+              - image_src
+              - image_alt
+              - background_image # layouts/_partials/admin/fields/background_image.yml
+    # The press article of a publication: a link or a PDF
+    press:
+      fields:
+        - title
+        - url
+        - pdf

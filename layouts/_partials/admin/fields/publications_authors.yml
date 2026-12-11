@@ -1,0 +1,12 @@
+{{/* Venn Capital: the author of a publication, a taxonomy of the site
+     (blog/venn-capital, blog/autres) */}}
+{{- $args := dict
+  "label" "Écrit par"
+  "name" "publications_authors"
+  "options" (slice "Venn Capital" "Autres")
+  "label_options" (dict "Venn Capital" "Venn Capital" "Autres" "Autres")
+  "required" true
+  "i18n" "duplicate"
+  -}}
+
+{{ partial "admin/widgets/select.js" $args }}

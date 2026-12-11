@@ -8,9 +8,11 @@ persons_statutes: Associé fondateur
 image:
   src: /images/uploads/pierrick-corbel.png
 contact:
-  linkedin: https://www.linkedin.com/in/pierrickcorbel-cfa/
   email: p.corbel@venn-capital.com
   phone: +33 6 45 20 27 95
+  socials:
+    - platform: linkedin
+      url: https://www.linkedin.com/in/pierrickcorbel-cfa/
 datas:
   - title: 18 ans
     text: d’expérience dans la gestion de portefeuille

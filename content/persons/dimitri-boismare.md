@@ -8,7 +8,9 @@ persons_statutes: Associé fondateur
 contact:
   phone: +33 6 45 20 28 75
   email: d.boismare@venn-capital.com
-  linkedin: https://www.linkedin.com/in/dimitri-boismare-7b23722/
+  socials:
+    - platform: linkedin
+      url: https://www.linkedin.com/in/dimitri-boismare-7b23722/
 datas:
   - title: 20 ans
     text: d’expérience dans le domaine de la sélection de gérants

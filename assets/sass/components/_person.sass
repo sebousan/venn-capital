@@ -20,7 +20,11 @@
         @extend .ratio-1x1
         align-self: flex-start
         background-color: $light
-        max-width: var(--card-media)
+        // v1 wrote the ratio of the thumbnail (--bs-aspect-ratio) and its width
+        // (--card-media) on the .media; v2 only writes its ratio, as width / height.
+        // 515px: the width of persons.thumbnail.desktop (config/_default/params.yaml)
+        --bs-aspect-ratio: calc(100% / (var(--media-ratio, 1)))
+        max-width: var(--card-media, 515px)
         order: -1
     
 
@@ -38,7 +42,7 @@
             right: 0
             top: 0
             z-index: 1
-        .name
+        .title
             color: var(--bs-card-color)
             font-size: px2rem(10)
             letter-spacing: px2rem(3)
@@ -48,7 +52,7 @@
             text-transform: uppercase
         .person-status
             margin-bottom: 0
-        .name
+        .title
             text-decoration: none
         .description
             display: none
@@ -88,7 +92,7 @@
         --bs-card-spacer-x: 0
         display: grid
         grid-template-columns: 100%
-        .name
+        .title
             @include font-size($h3-font-size)
             @include margin-bottom($global-spacing-semi)
         .featured-image,

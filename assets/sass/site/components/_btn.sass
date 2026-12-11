@@ -22,5 +22,20 @@
                 @include icon("arrow-right")
                 font-size: 1.4rem
                 margin-left: 1rem
+                // the glyph of the icon font of v1 took the letter-spacing of the .btn
+                margin-right: px2rem(3)
                 transition: transform $transition-duration $transition-effect
                 vertical-align: -0.35rem
+
+// The glyph of the icon font of v1 took the letter-spacing of the .btn, after
+// it: hugolify-theme-bootstrap draws the icons with a mask, 3px narrower
+.btn-filter::before,
+.share > button::before,
+.toc > div > button::before
+    margin-right: calc(.5rem + #{px2rem(3)})
+/*! purgecss start ignore */
+// the icon of external link: PurgeCSS keeps no [target] selector
+// (dynamicAttributes in the config of hugolify-theme-bootstrap)
+.btn[target="_blank"]::after
+    margin-right: px2rem(3)
+/*! purgecss end ignore */

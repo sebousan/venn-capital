@@ -12,6 +12,20 @@
     .metas
         @extend .card-footer
         padding-top: 0
+        // v2 writes the press in a .badge: it stays the plain text of v1
+        .press .badge
+            --bs-badge-border-radius: 0
+            --bs-badge-color: inherit
+            --bs-badge-font-size: inherit
+            --bs-badge-font-weight: inherit
+            --bs-badge-padding-x: 0
+            --bs-badge-padding-y: 0
+            display: inline
+            letter-spacing: inherit
+            line-height: inherit
+            padding: 0
+            text-transform: inherit
+            white-space: inherit
         @include media-breakpoint-up(md)
             flex-wrap: nowrap
             .date
@@ -20,7 +34,7 @@
                 overflow: hidden
                 text-overflow: ellipsis
                 white-space: nowrap
-    .name
+    .title
         color: $body-color
         font-size: 1rem
         font-weight: $font-weight-bold

@@ -1,0 +1,7 @@
+{{/* Venn Capital: the second surtitle of a push, see blocks/templates/pushes.html */}}
+{{- $args := dict
+  "label" "Second surtitre"
+  "name" "surtitle2"
+  -}}
+
+{{ partial "admin/widgets/string.js" $args }}
