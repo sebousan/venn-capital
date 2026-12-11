@@ -50,8 +50,8 @@ Ce site Web est régi par le droit français. Toute action relative à ce site W
 Le site web venn-capital.com est la propriété de :
 
 **Venn Capital** \
-75, bd Haussmann \
-75008 Paris \
+1165 Rue Jean René Guillibert Gauthier de la Lauzière \
+13290 Aix-en-Provence \
 France
 SASU au capital de 80 000,00 € - RCS Paris B 852 018 191
 Président: M. Dimitri Boismare

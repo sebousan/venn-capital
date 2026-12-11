@@ -1,0 +1,15 @@
+date_founded: '2019'
+area_served:
+  - name: FR
+  - name: LU
+  - name: BE
+  - name: CH
+address:
+  street: 1165 Rue Jean René Guillibert Gauthier de la Lauzière
+  zipcode: '13290'
+  city: Aix-en-Provence
+  country_code: FR
+  location: '{"type":"Point","coordinates":[5.368583,43.479659]}'
+contact:
+  email: contact@venn-capital.com
+tax_id: '852018191'
