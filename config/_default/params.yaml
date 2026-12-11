@@ -142,6 +142,10 @@ admin:
     # The footer repeats the menus of the header: no footer menu to edit
     menus:
       files: [nav-header-primary, nav-header-secondary, nav-legal, nav-social]
+    # The pages stay a flat list, without the tree of hugolify-admin (depth 5)
+    pages:
+      nested:
+        depth: 1
     # No statute to pick from: a person takes one from a list
     # (layouts/_partials/admin/fields/persons_statutes.yml)
     persons_statutes:
