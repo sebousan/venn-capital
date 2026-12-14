@@ -8,8 +8,8 @@ github.com/gohugoio/hugo-mod-jslibs-dist/popperjs/v2 v2.21100.20000 h1:GZxx4Hc+y
 github.com/gohugoio/hugo-mod-jslibs-dist/popperjs/v2 v2.21100.20000/go.mod h1:mFberT6ZtcchrsDtfvJM7aAH2bDKLdOnruUHl0hlapI=
 github.com/hugolify/hugolify-admin/v2 v2.0.0-65 h1:XUTfI7YVtiCT9uYUyM8rrZ5VkX8NxIHBBy/lMLJd720=
 github.com/hugolify/hugolify-admin/v2 v2.0.0-65/go.mod h1:lPDkZn5SuJ2zB96xU/kKH3gNWOovqgxutjgnBOin48M=
-github.com/hugolify/hugolify-theme-bootstrap v1.41.2 h1:i6Jl3w9egRetD70ZbfniQrgcGnYLfNkytxX4EfFwIK0=
-github.com/hugolify/hugolify-theme-bootstrap v1.41.2/go.mod h1:pkYnlkc5bsrtzdw96AGILn9pfVvyNpw6jhQEbEHEAsM=
+github.com/hugolify/hugolify-theme-bootstrap v1.41.3 h1:TZ4LOcIf2fc3vzwnS7JnY70FqS6Pkyera8AEXtkRaH8=
+github.com/hugolify/hugolify-theme-bootstrap v1.41.3/go.mod h1:pkYnlkc5bsrtzdw96AGILn9pfVvyNpw6jhQEbEHEAsM=
 github.com/hugolify/hugolify-theme-icons v1.9.0 h1:lhBYhKpvmF8yDjioEnEj/pRlvvO2tMgBY/5e/jm8vWs=
 github.com/hugolify/hugolify-theme-icons v1.9.0/go.mod h1:qH/RNcmaZI1oa+xoU2W2aGGG3d1b9JEAIT54jfA5ufs=
 github.com/hugolify/hugolify-theme-icons-bootstrap v1.0.0 h1:Nu5uL9/pm0yUZSmoAYnTWZe/NZ4bJuxS2X4R8lQZD2c=
@@ -32,8 +32,8 @@ github.com/hugolify/hugolify-theme-publications/v2 v2.9.0 h1:tylSQpGYejNlX6zJrI1
 github.com/hugolify/hugolify-theme-publications/v2 v2.9.0/go.mod h1:t+crYpkK1B3U3Amz+Auy0CxPA0rq0dEWGGh/EPeVxQk=
 github.com/hugolify/hugolify-theme/v2 v2.88.0 h1:cxBU2IHRw1ABUtHV9qLeeIotlq5C8Tpq9K8wBVYMfT0=
 github.com/hugolify/hugolify-theme/v2 v2.88.0/go.mod h1:49bO1E1dltejQfsaP5EYB4dv7oOUDhyWWio9OWK9FAw=
-github.com/lucide-icons/lucide v0.265.1-0.20261214104613-e3c57fb6e2a4 h1:Ev3jEAH0N0B/D0UUf6bF4ShlCIxpdLtgIkNv/gRrWqc=
-github.com/lucide-icons/lucide v0.265.1-0.20261214104613-e3c57fb6e2a4/go.mod h1:0HX/9u6n25zuV2HgBIuqfMfDktGNXmsvYqL1cOK4aWc=
+github.com/lucide-icons/lucide v0.265.1-0.20261214152557-cdf6b02c6719 h1:wtEnrtqaKcQsFZtvUvEz5GOpSM3K7b4g4Z/dMd89q0I=
+github.com/lucide-icons/lucide v0.265.1-0.20261214152557-cdf6b02c6719/go.mod h1:0HX/9u6n25zuV2HgBIuqfMfDktGNXmsvYqL1cOK4aWc=
 github.com/midzer/tobii v3.2.1+incompatible h1:7OzFt5SKgpo1BROxIK6xHY99Odeg6z2pvpfFXOFmdWM=
 github.com/midzer/tobii v3.2.1+incompatible/go.mod h1:ByXFkVm8ja2+TXT7L+lfkdEIeHW4IdWdsQO8zJ5mEqA=
 github.com/orestbida/cookieconsent v3.3.1+incompatible h1:AruYyQlZQV0WHjt/3SoRbnhPVfwwx9qzXVK6Y5oqiIU=

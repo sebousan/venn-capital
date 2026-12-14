@@ -8,7 +8,7 @@ require (
 	github.com/gohugoio/hugo-mod-bootstrap-scss/v5 v5.20300.20800 // indirect
 	github.com/gohugoio/hugo-mod-jslibs-dist/popperjs/v2 v2.21100.20000 // indirect
 	github.com/hugolify/hugolify-admin/v2 v2.0.0-65 // indirect
-	github.com/hugolify/hugolify-theme-bootstrap v1.41.2 // indirect
+	github.com/hugolify/hugolify-theme-bootstrap v1.41.3 // indirect
 	github.com/hugolify/hugolify-theme-icons v1.9.0 // indirect
 	github.com/hugolify/hugolify-theme-icons-bootstrap v1.0.0 // indirect
 	github.com/hugolify/hugolify-theme-icons-lucide v1.0.0 // indirect
@@ -20,7 +20,7 @@ require (
 	github.com/hugolify/hugolify-theme-publications-categories/v2 v2.4.0 // indirect
 	github.com/hugolify/hugolify-theme-publications/v2 v2.9.0 // indirect
 	github.com/hugolify/hugolify-theme/v2 v2.88.0 // indirect
-	github.com/lucide-icons/lucide v0.265.1-0.20261214104613-e3c57fb6e2a4 // indirect
+	github.com/lucide-icons/lucide v0.265.1-0.20261214152557-cdf6b02c6719 // indirect
 	github.com/midzer/tobii v3.2.1+incompatible // indirect
 	github.com/orestbida/cookieconsent v3.3.1+incompatible // indirect
 	github.com/simple-icons/simple-icons v0.0.0-20260607021030-c3777a7e48a5 // indirect
