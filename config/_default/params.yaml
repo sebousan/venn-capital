@@ -78,6 +78,7 @@ admin:
   media:
     max_file_size: 1000000 # 1 Mo, as in v1
     pdf_max_file_size: 20000000 # 20 Mo, as in v1
+    video_max_file_size: 10000000 # 10 Mo
 
   blocks:
     enable:
