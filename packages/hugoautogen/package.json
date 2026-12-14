@@ -10,5 +10,6 @@
     "style-dictionary": "^5.0.0"
   },
   "name": "venn-capital",
+  "private": true,
   "version": "0.1.0"
 }
