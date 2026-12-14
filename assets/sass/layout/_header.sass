@@ -6,8 +6,6 @@ header[role="banner"]
     transition: top .3s ease
     width: 100%
     z-index: 100
-    .modal-open &
-        z-index: $zindex-modal
 
     html:not(.is-menu-open).is-scrolling-down &
         &:not(:hover)
@@ -84,7 +82,9 @@ header[role="banner"]
             .title
                 @extend .modal-title
                 display: none
-            button
+            // v2 gives the button the class .btn-close: the selector outweighs
+            // .modal-header .btn-close of Bootstrap
+            button.btn-close
                 @extend .btn-close
                 background-image: escape-svg($btn-close-bg)
                 background-position: center
@@ -106,3 +106,11 @@ header[role="banner"]
             text-align: center
         .nav-secondary
             margin-top: 2rem
+
+/*! purgecss start ignore */
+// Above the backdrop of the menu: Bootstrap's script sets .modal-open, which
+// PurgeCSS cannot find in hugo_stats.json (the config of hugolify-theme-bootstrap
+// does not safelist it)
+.modal-open header[role="banner"]
+    z-index: $zindex-modal
+/*! purgecss end ignore */

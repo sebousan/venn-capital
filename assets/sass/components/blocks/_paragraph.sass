@@ -1,23 +1,42 @@
 .block-paragraph
-    h2:last-child,
-    .text:last-child p:last-child
+    // v2 groups the surtitle and the title of a paragraph in a .heading: they
+    // keep the layout of v1, where they stood alone in the column
+    // (and not the layout of the heading of a block, site/components/blocks/_block.sass)
+    .paragraph > .heading
+        display: contents
+        h2
+            margin-bottom: $headings-margin-bottom
+            padding-left: 0
+            padding-right: 0
+            text-wrap: wrap
+        // the surtitle keeps its space before a title, or before the text
+        > p.surtitle
+            @include margin-bottom($global-spacing)
+    .paragraph > .heading:last-child > p.surtitle:last-child
         margin-bottom: 0
+    // v2 writes an empty .cta after the text when there is no button: the
+    // text ends the paragraph all the same (:has() cannot be nested)
+    .paragraph > .heading:last-child h2,
+    .text:not(:has(+ .cta *)) p:last-child
+        margin-bottom: 0
+    .cta:not(:has(*))
+        display: none
     .row > div
         @extend .offset-md-1
-    .surtitle:not(:last-child)
-        @include margin-bottom($global-spacing)
     .btn
         @include link-arrow
         @extend .btn-secondary
 
     @include media-breakpoint-up(md)
-        .col-md-8
+        .col-medium
             .surtitle
                 margin-left: -13%
-        .col-md-10
+        .col-large
             .surtitle
                 margin-left: -10.2%
 
     @include media-breakpoint-up(lg)
-        .surtitle:not(:last-child)
+        .paragraph > .heading > p.surtitle
             margin-bottom: px2rem(90)
+        .paragraph > .heading:last-child > p.surtitle:last-child
+            margin-bottom: 0

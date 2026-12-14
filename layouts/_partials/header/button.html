@@ -1,0 +1,7 @@
+{{/* The burger is drawn on the empty span (assets/sass/layout/_header.sass) */}}
+{{ partial "commons/dialog/button.html" (dict
+  "id" "navigation"
+  "class" "btn-menu"
+  "params" site.Params.header
+  "ariaLabel" (i18n "navigation.menu")
+  "content" ("<span></span>" | safeHTML)) }}

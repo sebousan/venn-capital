@@ -1,0 +1,12 @@
+{{/* Venn Capital: the carousel of the site, see blocks/templates/carousel.html */}}
+{{- $items := dict "items" (dict "name" "carousel" "fields" (slice "title" "image")) -}}
+{{- $fields := partial "admin/func/GetFields.html" (dict "block" . "fields" (slice $items "background")) -}}
+
+{{- $args := dict
+  "label" "Carrousel"
+  "name" "carousel"
+  "collapsed" false
+  "fields" $fields
+  -}}
+
+{{ partial "admin/widgets/object.js" $args }}

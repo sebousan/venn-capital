@@ -1,0 +1,4 @@
+// v1 imported the Sass of cookieconsent after Bootstrap, and its core/_global.scss
+// set $font-weight-bold: 600 for all the theme and the site that came after:
+// v2 no longer imports it, the site keeps the weight of v1
+$font-weight-bold: 600;

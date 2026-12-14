@@ -1,0 +1,10 @@
+{{/* Venn Capital: the statutes are a list, with no page of their own to pick
+     from in a collection (as in v1) */}}
+{{- $args := dict
+  "label" "Statut"
+  "name" "persons_statutes"
+  "options" (slice "Associé fondateur" "Responsable du développement")
+  "i18n" "duplicate"
+  -}}
+
+{{ partial "admin/widgets/select.js" $args }}

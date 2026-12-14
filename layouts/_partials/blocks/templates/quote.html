@@ -1,0 +1,39 @@
+<section class="block-quote {{- with .background }} block-bg{{ end }}" {{- partial "func/SetAnim.html" (dict "element" "block") }}>
+  <div class="container">
+    <div class="row">
+      <div>
+        <div>
+          <figure class="quote">
+            {{ partial "blocks/heading.html" (dict "container" false "heading" .heading) }}
+            
+            {{- with .quote }}
+              <blockquote {{- if gt (len .) 150 }} class="quote-long"{{ end }}>
+                <p>{{ partial "func/PrepareHTML.html" . }}</p>
+              </blockquote>
+            {{ end -}}
+          
+            {{- with .author }}
+              <figcaption>
+                {{ with .image}}
+                  {{- $desktop := site.Params.blocks.quote.desktop | default false -}}
+                  {{ partial "commons/image.html" (dict
+                      "src" .src
+                      "alt" .alt
+                      "desktop" $desktop
+                      "crop" "top"
+                    ) }}
+                {{ end }}
+                <div>
+                  {{ with .title}}
+                    <cite>{{ partial "func/PrepareHTML.html" . }}</cite><br>
+                  {{ end }}
+                  {{ partial "func/PrepareHTML.html" .text }}
+                </div>
+              </figcaption>
+            {{ end -}}
+          </figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

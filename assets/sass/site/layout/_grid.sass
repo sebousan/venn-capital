@@ -1,0 +1,7 @@
+// hugolify-theme-bootstrap sets the sidebar and the table of contents right
+// after the content from xxl (span 3): v1 pushed them to the end of the row
+.grid >
+    @include media-breakpoint-up(xxl)
+        .sidebar,
+        .toc
+            grid-column: 10 / 13

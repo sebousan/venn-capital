@@ -1,0 +1,11 @@
+{{/* Venn Capital: a text on its own, see blocks/templates/information.html */}}
+{{- $fields := partial "admin/func/GetFields.html" (dict "block" . "fields" (slice "text_markdown")) -}}
+
+{{- $args := dict
+  "label" "Information"
+  "name" "information"
+  "collapsed" false
+  "fields" $fields
+  -}}
+
+{{ partial "admin/widgets/object.js" $args }}

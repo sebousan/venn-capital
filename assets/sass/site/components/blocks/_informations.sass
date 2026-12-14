@@ -1,4 +1,16 @@
 .block-informations
+    // hugolify-theme-bootstrap sizes the columns of the grid on its > div
+    // children: v2 makes it a list, the columns are its li
+    .items
+        @extend .list-unstyled
+        margin-bottom: 0
+        > li
+            @include make-col-ready()
+        @for $i from 2 through 6
+            &-#{$i}
+                > li
+                    @include media-breakpoint-up(lg)
+                        @include make-col(1, $i)
     .item 
         --bs-card-bg: transparent
         text-align: center

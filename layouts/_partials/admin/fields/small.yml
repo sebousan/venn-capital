@@ -1,0 +1,9 @@
+{{/* Venn Capital: small pushes, see blocks/templates/pushes.html */}}
+{{- $args := dict
+  "label" "Petits pushes ?"
+  "name" "small"
+  "default" false
+  "i18n" "duplicate"
+  -}}
+
+{{ partial "admin/widgets/boolean.js" $args }}

@@ -1,0 +1,25 @@
+{{ with .}}
+  <section class="block-cta{{ with .background }} block-bg{{ end }}"{{ partial "func/SetAnim.html" (dict "element" "block") }}>
+    <div class="container">
+
+      <div class="wrapper">
+        <div class="content">
+          {{/* v1 wrote a .container in the heading of the blocks */}}
+          {{ partial "blocks/heading.html" (merge . (dict "container" true)) }}
+          {{ partial "commons/cta.html" .cta }}
+        </div>
+        {{ with .image}}
+          {{- $desktop := site.Params.blocks.cta.desktop | default false -}}
+          {{- $mobile := site.Params.blocks.cta.mobile | default false -}}
+          {{ partial "commons/image.html" (dict
+              "src" .src
+              "alt" .alt
+              "desktop" $desktop
+              "mobile" $mobile
+            ) }}
+        {{ end }}
+      </div>
+
+    </div>
+  </section>
+{{ end }}

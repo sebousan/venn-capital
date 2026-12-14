@@ -1,0 +1,11 @@
+{{/* The menu stays a full screen Bootstrap modal at every width, as in v1:
+     its dialog wrappers are what bootstrap/modal.js and the site's SASS expect */}}
+{{ partialCached "header/button.html" . }}
+<div class="modal" tabindex="-1" id="navigation" aria-labelledby="navigationLabel">
+  <div class="modal-dialog modal-fullscreen modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content">
+      {{ partialCached "header/panel/header.html" . }}
+      {{ partial "header/panel/content.html" . }}
+    </div>
+  </div>
+</div>

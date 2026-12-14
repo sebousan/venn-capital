@@ -1,8 +1,10 @@
 .heading-filter
     @include margin-bottom($global-spacing)
     @include margin-top($global-spacing)
+    // the title of the list: an h1 in v1, an h2 in v2 (the hero holds the h1)
     .surtitle,
-    h1
+    h1,
+    h2
         display: none
     
     @include media-breakpoint-up(xxl)

@@ -1,12 +1,47 @@
-.contact-list
+// The contact details of a person (layouts/_partials/persons/contact-list.html).
+// v1 drew this card in hugolify-theme; v2 only draws a .contact-card, and gives
+// the class .contact-list to its own list of details, inside: the card is the aside
+aside.contact-list
+    --bs-card-border-width: 0
     --bs-card-bg: transparent
     --bs-card-spacer-y: 2.5rem
     --bs-card-spacer-x: 0
+    @extend .card
     text-align: center
+    > div
+        @extend .card-body
+        > p
+            @include font-size($h5-font-size)
+            font-family: $headings-font-family
+            font-weight: $headings-font-weight
+            line-height: $headings-line-height
+            margin-bottom: $headings-margin-bottom
     b
         display: none
+    ul
+        list-style: none
+        margin-bottom: 0
+        padding-left: 0
+        &:not(.nav-social)
+            line-height: 1.8
+    li
+        max-width: calc(100vw - (var(--bs-card-spacer-x) * 2) - (var(--bs-gutter-x) * 2))
+        overflow: hidden
+        text-overflow: ellipsis
+        white-space: nowrap
+        @include media-breakpoint-down(lg)
+            max-width: calc(100vw - (var(--bs-card-spacer-x) * 2) - (#{$gutter-mobile} * 2))
     .nav
         justify-content: center
+    .nav-social
+        margin-bottom: calc(var(--bs-nav-link-padding-y) * -1)
+        margin-left: calc(var(--bs-nav-link-padding-x) * -1)
+        margin-top: .5rem
+    // no icon of external link (a[target="_blank"]), as in v1, where an empty
+    // glyph kept its margin
+    a::after
+        background: none
+        width: 0
     ul:not(.nav-social),
     .person-status
         font-size: 1rem

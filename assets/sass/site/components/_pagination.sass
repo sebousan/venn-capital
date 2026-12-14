@@ -20,6 +20,14 @@
         background-color: transparent
         &:hover
             background-color: $primary-lighten
+    // hugolify-theme-bootstrap draws the icons as 1em wide blocks, at the start
+    // of the link: centred, as the glyphs of v1
+    .first::before,
+    .previous::before,
+    .next::after,
+    .last::after
+        margin-left: auto
+        margin-right: auto
     .first,
     .last
         @include media-breakpoint-down(md)
@@ -28,3 +36,9 @@
 .pagination-between
     a
         --bs-pagination-hover-color: #{$primary-darken}
+// v2 wraps the surtitle and the title of a link in a .content: they stay
+// the flex items of v1, aligned as the link aligns them
+.pagination-between .content
+    align-items: inherit
+    display: flex
+    flex-direction: column
