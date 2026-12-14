@@ -1,0 +1,38 @@
+# URLs of the v1 site (live until December 2026) moved to the v2 URLs of
+# config/_default/permalinks.yaml. Netlify applies the first rule that matches.
+
+# News: same slug, /news/ became /actualite/
+/news/*  /actualite/:splat  301
+
+# Statutes of the team
+/team/statutes/*  /notre-equipe/:splat  301
+
+# Publications: /publications/<slug>/ became /blog/<date>-<slug>/
+/publications/fund-managers-who-take-big-bets-skilled-or-overconfident/  /blog/2006-03-01-fund-managers-who-take-big-bets-skilled-or-overconfident/  301
+/publications/optimal-vs-naive-diversification/  /blog/2009-01-01-optimal-vs-naive-diversification/  301
+/publications/why-does-an-equal-weighted-portfolio-outperform-value-and-price-weighted-portfolios/  /blog/2012-03-01-why-does-an-equal-weighted-portfolio-outperform-value-and-price-weighted-portfolios/  301
+/publications/fund-manager-overconfidence-and-investment-performance-evidence-from-mutual-funds/  /blog/2012-04-25-fund-manager-overconfidence-and-investment-performance-evidence-from-mutual-funds/  301
+/publications/the-wisdom-of-crowds/  /blog/2014-03-04-the-wisdom-of-crowds/  301
+/publications/the-guardian/  /blog/2015-07-18-the-guardian/  301
+/publications/mckinsaycompany/  /blog/2017-12-01-mckinsaycompany/  301
+/publications/les-avantages-competitifs-des-superinvestors/  /blog/2020-04-28-les-avantages-competitifs-des-superinvestors/  301
+/publications/le-cycle-des-styles/  /blog/2020-05-20-le-cycle-des-styles/  301
+/publications/financial-time/  /blog/2021-05-07-financial-time/  301
+/publications/lintelligence-collective-au-service-de-linvestissement/  /blog/2021-12-02-lintelligence-collective-au-service-de-linvestissement/  301
+/publications/recession-a-tale-of-two-markets/  /blog/2022-06-02-recession-a-tale-of-two-markets/  301
+/publications/diversification-versus-concentration-le-match/  /blog/2022-09-27-diversification-versus-concentration-le-match/  301
+/publications/2023-back-to-the-future/  /blog/2022-12-30-2023-back-to-the-future/  301
+/publications/fouloscopie/  /blog/2023-02-17-fouloscopie/  301
+/publications/the-washington-post/  /blog/2023-02-26-the-washington-post/  301
+/publications/how-asset-managers-can-break-down-biases/  /blog/2023-10-01-how-asset-managers-can-break-down-biases/  301
+/publications/too-big-to-ignore/  /blog/2023-12-08-too-big-to-ignore/  301
+/publications/2024-same-player-shoots-again/  /blog/2023-12-27-2024-same-player-shoots-again/  301
+/publications/2025-le-monde-a-lendroit/  /blog/2025-01-01-2025-le-monde-a-lendroit/  301
+/publications/le-reveil-des-small-mid-caps-americaines-un-signal-que-le-rallye-selargit/  /blog/2025-10-03-le-reveil-des-small-mid-caps-americaines-un-signal-que-le-rallye-selargit/  301
+/publications/intelligence-artificielle-/-intelligence-collective-le-modele-du-centaure/  /blog/2025-12-08-intelligence-artificielle-intelligence-collective-le-modele-du-centaure/  301
+/publications/2026-le-mythe-devient-cycle/  /blog/2026-01-01-2026-le-mythe-devient-cycle/  301
+/publications/petites-et-moyennes-capitalisations-us-simple-rotation-tactique-ou-debut-dun-cycle-plus-durable/  /blog/2026-02-13-petites-et-moyennes-capitalisations-us-simple-rotation-tactique-ou-debut-dun-cycle-plus-durable/  301
+/publications/de-fomo-a-fobo-lintelligence-artificielle-bouleverse-les-marches/  /blog/2026-03-06-de-fomo-a-fobo-lintelligence-artificielle-bouleverse-les-marches/  301
+/publications/les-gerants-de-notre-panel-renforcent-les-titres-penalises-par-les-craintes-liees-a-lia/  /blog/2026-05-19-les-gerants-de-notre-panel-renforcent-les-titres-penalises-par-les-craintes-liees-a-lia/  301
+/publications/mid-caps-americaines-le-sweet-spot-oublie-du-marche-actions/  /blog/2026-05-28-mid-caps-americaines-le-sweet-spot-oublie-du-marche-actions/  301
+/publications/*  /blog/  301
